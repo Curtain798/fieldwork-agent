@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="364" viewBox="0 0 1100 364" role="img" aria-labelledby="title desc">
+  <title id="title">Fieldwork Agent · Seven-day trial conversion</title>
+  <desc id="desc">Synthetic trial data. Starting from 37 percent, within-group changes add 7 percentage points and the mix subtracts 12, ending at 32 percent. Failures per hundred attempts rise from 2 to 7.</desc>
+  <rect width="1100" height="364" rx="20" fill="#0c3632"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#f6faf5">
+    <g transform="translate(40 30)">
+      <rect width="32" height="32" rx="8" fill="#b1f5cf"/>
+      <path d="M7 8h20l-4 5H7zm0 8h13l-4 5H7zm0 8h7l-3 3H7z" fill="#0c3632"/>
+      <text x="46" y="22" font-weight="600" font-size="16" letter-spacing="2">FIELDWORK  /  RELEASE REVIEW</text>
+    </g>
+    <text x="1058" y="52" text-anchor="end" font-size="15" fill="#c4ddd6" letter-spacing="1">SYNTHETIC DATA   ·   200 ACCOUNTS</text>
+    <path d="M40 82H1060M700 110V330" stroke="#42645e"/>
+    <text x="40" y="125" font-size="25" font-weight="600">Seven-day trial conversion</text>
+    <g fill="none" stroke="#94bcb3" stroke-dasharray="5 5"><path d="M152 191H211M317 170H376M482 206H541"/></g>
+    <path d="M40 302H662" stroke="#8ab0a6"/>
+    <rect x="46" y="191" width="106" height="111" rx="5" fill="#e1f0ea"/>
+    <rect x="211" y="170" width="106" height="21" rx="4" fill="#72e8b3"/>
+    <rect x="376" y="170" width="106" height="36" rx="4" fill="#faa87d"/>
+    <rect x="541" y="206" width="106" height="96" rx="5" fill="#b2d7cc"/>
+    <g font-size="23" font-weight="600" text-anchor="middle">
+      <text x="99" y="180">37%</text><text x="264" y="159" fill="#8bf4bf">+7 pp</text>
+      <text x="429" y="159" fill="#ffb58b">−12 pp</text><text x="594" y="195">32%</text>
+    </g>
+    <g fill="#d6e6e0" text-anchor="middle" font-size="17">
+      <text x="99" y="330">v1</text><text x="264" y="330">Within groups</text>
+      <text x="429" y="330">Customer mix</text><text x="594" y="330">v2</text>
+    </g>
+    <text x="740" y="126" fill="#ffb58b" font-size="15" font-weight="bold" letter-spacing="2">REVIEW BEFORE EXPANDING</text>
+    <text x="740" y="198" font-size="64" font-weight="600">2 → 7</text>
+    <text x="740" y="231" font-size="22">failures per 100 uses</text>
+    <path d="M740 254H1058" stroke="#42645e"/>
+    <text x="740" y="286" font-size="17" fill="#c4ddd6">Largest increase in failure rate</text>
+    <text x="740" y="317" font-size="19" fill="#fff">Direct · No prior free use</text>
+  </g>
+</svg>

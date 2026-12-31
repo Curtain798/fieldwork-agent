@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Fieldwork Agent</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true">
+          <rect width="36" height="36" rx="10" fill="#044e43" />
+          <path d="M8 11h21L25 16H8zm0 8h14l-4 5H8z" fill="#abf2cb" />
+          <path d="M8 27h8l-4 4H8z" fill="#fff" />
+        </svg>
+        Fieldwork <span>Agent</span>
+      </div>
+      <div class="actions">
+        <span class="status" id="mode"></span>
+        <button id="lang" class="btn">English</button>
+        <button id="download" class="btn primary" disabled>
+          <span aria-hidden="true">↓</span>
+          <span data-en="Export report">导出报告</span>
+        </button>
+      </div>
+    </header>
+    <div class="wrap">
+      <aside>
+        <div class="over" data-en="Investigations">分析工作区</div>
+        <nav id="cases" aria-label="Cases"></nav>
+        <div class="file">
+          <div class="over" data-en="Data source">数据来源</div>
+          <div id="filename"></div>
+          <button id="load" class="btn wide" data-en="Import data">
+            导入本地数据
+          </button>
+          <button
+            id="restore"
+            class="flat"
+            hidden
+            data-en="Remove input &amp; reset"
+          >
+            移除数据，恢复样例
+          </button>
+        </div>
+        <section class="history">
+          <div class="over" data-en="Recent questions">本次提问</div>
+          <div id="history"></div>
+          <button class="flat" id="clear" data-en="Clear history">
+            清空记录
+          </button>
+        </section>
+        <span class="signature">Curtain798 / Fieldwork</span>
+      </aside>
+      <main>
+        <div class="topline">
+          <div id="current"></div>
+          <span id="label"></span>
+        </div>
+        <form id="ask">
+          <label class="visually" for="query" data-en="Question">问题</label>
+          <input id="query" autocomplete="off" maxlength="600" required />
+          <button id="run" class="btn primary" type="submit">
+            <span data-en="Run">分析</span> ↗
+          </button>
+        </form>
+        <div id="quick"></div>
+        <div id="notice" role="status" hidden></div>
+        <section id="output" hidden>
+          <div id="tabs">
+            <div class="tabbar">
+              <button data-tab="brief" data-en="Brief">分析简报</button>
+              <button data-tab="sources" data-en="Evidence">证据明细</button>
+              <button data-tab="steps" data-en="Run log">执行记录</button>
+            </div>
+            <button id="json" class="flat">JSON ↓</button>
+          </div>
+          <div id="result" aria-live="polite"></div>
+        </section>
+      </main>
+    </div>
+    <dialog id="importer">
+      <form id="import-form">
+        <div class="topline">
+          <h2 data-en="Local data">导入数据</h2>
+          <button type="button" id="close" class="btn" aria-label="Close">
+            ×
+          </button>
+        </div>
+        <p id="instructions"></p>
+        <div id="inputs"></div>
+        <p
+          class="small"
+          data-en="UTF-8 · 4 MB per file. Processed in memory on this computer. The export may contain sensitive data."
+        >
+          每份文件限 4 MB，编码为
+          UTF-8。数据在本机内存中处理，导出的报告可能包含敏感信息。
+        </p>
+        <p id="import-error" role="alert"></p>
+        <button
+          class="btn primary wide"
+          type="submit"
+          data-en="Validate &amp; analyze"
+        >
+          校验并分析
+        </button>
+      </form>
+    </dialog>
+    <noscript
+      >This workspace requires JavaScript. Use python -m fieldwork ask for the
+      CLI.</noscript
+    >
+  </body>
+</html>

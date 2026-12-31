@@ -1,0 +1,76 @@
+{
+  "schema_version": "funnel-audit/1",
+  "source": {
+    "sha256": "92bf3af433f130ee7d55ec93d2a96e8883eb58b6b7cc16c3cf42ae3fe4bb9a91",
+    "input_rows": 6
+  },
+  "periods": {
+    "baseline": {
+      "label": "before",
+      "rows": 3,
+      "visitors": 200,
+      "conversions": 90,
+      "rate": 0.45
+    },
+    "comparison": {
+      "label": "after",
+      "rows": 3,
+      "visitors": 200,
+      "conversions": 42,
+      "rate": 0.21
+    }
+  },
+  "effects": {
+    "within_pp": 5.333333333333333,
+    "mix_pp": -29.333333333333332,
+    "entry_exit_pp": 0.0,
+    "change_pp": -24.0
+  },
+  "checks": {
+    "exact_reconciliation": true,
+    "sql_replay_agrees": true,
+    "strict_simpson_reversal": true
+  },
+  "units": {
+    "rate_and_weight": "fraction",
+    "effects": "percentage points"
+  },
+  "segments": [
+    {
+      "segment": "New",
+      "base_rows": 1,
+      "comp_rows": 2,
+      "base_visitors": 100,
+      "comp_visitors": 180,
+      "base_conversions": 10,
+      "comp_conversions": 24,
+      "base_rate": 0.1,
+      "comp_rate": 0.13333333333333333,
+      "base_weight": 0.5,
+      "comp_weight": 0.9,
+      "within_pp": 2.3333333333333335,
+      "mix_pp": 4.666666666666667,
+      "entry_exit_pp": 0.0,
+      "change_pp": 7.0,
+      "status": "continuing"
+    },
+    {
+      "segment": "Returning",
+      "base_rows": 2,
+      "comp_rows": 1,
+      "base_visitors": 100,
+      "comp_visitors": 20,
+      "base_conversions": 80,
+      "comp_conversions": 18,
+      "base_rate": 0.8,
+      "comp_rate": 0.9,
+      "base_weight": 0.5,
+      "comp_weight": 0.1,
+      "within_pp": 3.0,
+      "mix_pp": -34.0,
+      "entry_exit_pp": 0.0,
+      "change_pp": -31.0,
+      "status": "continuing"
+    }
+  ]
+}
